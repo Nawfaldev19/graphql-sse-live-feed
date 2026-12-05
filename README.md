@@ -2,6 +2,8 @@
 
 A live activity feed for a network of makerspaces: members see bookings and announcements from their own space the moment they happen, and never from anyone else's. GraphQL subscriptions over Server-Sent Events, a TypeScript Node server, and a React client.
 
+**Live demo:** [live-feed-web.onrender.com](https://live-feed-web.onrender.com): pick a person, no passwords. It runs on a free tier, so the first load after a quiet spell may take a minute while the server wakes up. Demo data resets on restart.
+
 [![CI](https://github.com/Nawfaldev19/graphql-sse-live-feed/actions/workflows/ci.yml/badge.svg)](https://github.com/Nawfaldev19/graphql-sse-live-feed/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -140,7 +142,7 @@ Strategy, the isolation tests, and known gaps: [docs/TESTING.md](docs/TESTING.md
 
 ## Project status
 
-Complete as a portfolio demo (v1.1.0, see the [changelog](CHANGELOG.md)). Not deployed; there is no hosted demo, so run it locally with the quick start above.
+Complete as a portfolio demo (v1.1.0, see the [changelog](CHANGELOG.md)). Live on Render's free tier (see the live demo link above); run it locally with the quick start above.
 
 <details>
 <summary>Recapturing the screenshot</summary>
